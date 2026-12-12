@@ -1,0 +1,26 @@
+# Data and PHI-mimicking artifacts: never commit (only the synthetic generator is committed)
+*.duckdb
+*.duckdb.wal
+*.parquet
+data/*.csv
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

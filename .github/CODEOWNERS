@@ -1,0 +1,8 @@
+# Protected paths require a code-owner review (enforced by branch protection).
+# NOTE: the PR author cannot approve their own PR, so a second owner (the
+# reviewer account) MUST be added to each line below before protection is
+# applied, e.g.:  /src/billing_rules/engine/ @Max-Garza @<reviewer-account>
+/src/billing_rules/engine/ @Max-Garza
+/src/billing_rules/audit/ @Max-Garza
+/.github/ @Max-Garza
+/openspec/specs/ @Max-Garza
